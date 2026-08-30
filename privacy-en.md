@@ -37,7 +37,7 @@ Data leaves the device only through the features listed in Section 5, and only i
 | Bluetooth (BLE) identifiers (MAC address), device names, signal strength, manufacturer data, timestamps | To identify tracking devices and to judge whether the same device follows you | On device | **No** |
 | Wi-Fi access point identifiers (BSSID/SSID), signal strength | Same | On device | **No** |
 | **Location, including background location** | Multi-location analysis — whether the same device is seen at several distant places. This is the core detection logic and **cannot work without location** | On device | **No** |
-| **Microphone audio** | Detection of ultrasonic (inaudible) signals and voice/conversation analysis. Recordings are created only when you explicitly start one | On device | **No** |
+| ~~Microphone audio~~ | **The Google Play build does not use the microphone.** Audio features (ultrasonic detection, voice analysis, conversation recording) are not included, and `RECORD_AUDIO` is not declared | — | — |
 | **List of installed apps** | Stalkerware screening — matched against a known list entirely on your device | On device (matching only; the list itself is not transmitted) | **No** |
 | Device information (model, Android version, Android ID) | To associate detection history with the device | On device | **No** |
 | Accelerometer/gyroscope readings | To tell movement from rest (reduces false positives) | On device | **No** |
@@ -60,7 +60,7 @@ It contains **no advertising SDK and no analytics SDK.**
 
 | Feature | Destination | What is sent | Default |
 |---|---|---|---|
-| External sync (cloud backup) | Google Firebase Realtime Database operated by us | Detection history, location, audio analysis results, device information | **Off**; only if you enable it |
+| External sync (cloud backup) | Google Firebase Realtime Database operated by us | Detection history, location, device information | **Off**. The Play build ships without any endpoint, so it cannot be enabled |
 | Vendor lookup | `api.macvendors.com` (third party) | **Only the first 3 bytes** of a MAC address (the manufacturer part). The device-identifying second half is never sent | **Off** |
 | Notification relay | `ntfy.sh` | Alert text | **Off** (family build only; the public build contains no endpoint) |
 
