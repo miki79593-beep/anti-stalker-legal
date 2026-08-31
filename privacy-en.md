@@ -14,7 +14,7 @@ layout: default
 
 | | |
 |---|---|
-| Provider | Yujiro Kawaguchi |
+| Provider | Yoshifumi Kawaguchi |
 | Address | 629-1 Kunitake, Yame, Fukuoka 836-0046, Japan |
 | Contact | mymikiyuuzi@pm.me |
 

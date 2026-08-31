@@ -8,7 +8,7 @@ layout: default
 **Effective**: August 30, 2026
 
 ## 1. Scope
-These Terms govern your use of the app provided by Yujiro Kawaguchi (629-1 Kunitake, Yame, Fukuoka 836-0046, Japan) ("we"). By installing or using the
+These Terms govern your use of the app provided by Yoshifumi Kawaguchi (629-1 Kunitake, Yame, Fukuoka 836-0046, Japan) ("we"). By installing or using the
 app you agree to them.
 
 ## 2. Purpose
