@@ -5,7 +5,7 @@ layout: default
 # Privacy Policy
 
 **App**: Anti-Stalker Detector (`com.nove_infinity.anti_stalker_detector`)
-**Applies to**: v2.60.0 and later
+**Applies to**: v2.63.0 and later
 **Effective**: August 30, 2026 (full revision of the February 12, 2026 version)
 
 ---
@@ -49,7 +49,11 @@ It contains **no advertising SDK and no analytics SDK.**
 
 ## 4. Retention and deletion
 
-- Detection history stays on your device until you delete it.
+- Detection history stays on your device.
+- **Records older than 30 days are deleted automatically** (once a day).
+  With the paid feature, automatic deletion is disabled and records stay until you delete them.
+  ⚠️ Corrected 2026-09-01: an earlier version said history stayed "until you delete it".
+  In fact the app has deleted records older than 30 days since the first release.
 - You can delete history from the app's settings. **Uninstalling the app removes the data on the device.**
 - You may export the history database to device storage for evidentiary purposes.
   **Exported files contain location data** — handle them with care.
@@ -83,6 +87,11 @@ If you do not consent, leave it disabled (it is disabled by default). **All dete
 
 If you obtain the app from Google Play, **Google collects crash and ANR records**, which we view as
 aggregate statistics. This is a Google Play mechanism, not a collection performed by us.
+
+If you use the in-app purchase (evidence report export and history retention),
+**the purchase and payment are handled entirely by Google Play.**
+This app never receives card numbers or any payment details.
+The only thing the app stores on your device is a boolean: whether the purchase is active.
 
 ---
 

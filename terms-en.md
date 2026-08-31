@@ -4,7 +4,7 @@ layout: default
 
 # Terms of Service
 
-**App**: Anti-Stalker Detector (`com.nove_infinity.anti_stalker_detector`)
+**App**: 追跡タグ検出 / Anti-Stalker Detector (`com.nove_infinity.anti_stalker_detector`)
 **Effective**: August 30, 2026
 
 ## 1. Scope
@@ -37,10 +37,16 @@ The app is a tool for you to check for tracking devices and monitoring apps arou
 Handled per the **Privacy Policy**. By default, data stays on your device only.
 
 ## 6. Paid features and subscriptions
-1. Purchase, renewal, and cancellation are handled entirely through **Google Play**.
-2. Subscriptions renew automatically until cancelled in Google Play's subscription settings.
-3. **Refunds follow Google Play's refund policy.** We do not issue refunds directly.
-4. Prices and contents may change, with prior notice in the app.
+1. **Detection, alerts and the stalkerware check are free.** No price-based limits apply to them.
+2. Only two things are paid (monthly):
+   - Exporting your detection log as **CSV**
+   - **Keeping history** instead of deleting it (without the purchase, records older than 30 days are
+     removed automatically — this was already the behaviour before any purchase existed)
+3. Purchasing does **not** cause any data to leave your device.
+4. Purchase, renewal, and cancellation are handled entirely through **Google Play**.
+5. Subscriptions renew automatically until cancelled in Google Play's subscription settings.
+6. **Refunds follow Google Play's refund policy.** We do not issue refunds directly.
+7. Prices and contents may change, with prior notice in the app.
 
 ## 7. Limitation of liability
 1. Except in cases of our wilful misconduct or gross negligence, we are not liable for damages arising
