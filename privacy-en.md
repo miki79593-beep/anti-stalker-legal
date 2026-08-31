@@ -50,10 +50,12 @@ It contains **no advertising SDK and no analytics SDK.**
 ## 4. Retention and deletion
 
 - Detection history stays on your device.
-- **Records older than 30 days are deleted automatically** (once a day).
-  With the paid feature, automatic deletion is disabled and records stay until you delete them.
-  ⚠️ Corrected 2026-09-01: an earlier version said history stayed "until you delete it".
-  In fact the app has deleted records older than 30 days since the first release.
+- **Free use**: records older than 30 days are deleted automatically (once a day).
+- **With the paid feature**: automatic deletion is disabled. Records stay until you delete them.
+
+> ⚠️ **Corrected 2026-09-01**: an earlier version said history stayed "until you delete it".
+> In fact the app has deleted records older than 30 days since the first release.
+> The two lines above are the correct description.
 - You can delete history from the app's settings. **Uninstalling the app removes the data on the device.**
 - You may export the history database to device storage for evidentiary purposes.
   **Exported files contain location data** — handle them with care.
